@@ -1,6 +1,6 @@
 # Lean apps Scoop bucket
 
-Scoop manifests for four free, read-only viewers for Windows:
+Scoop manifests for five free, read-only viewers for Windows:
 
 | App | What it opens | Command |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Scoop manifests for four free, read-only viewers for Windows:
 | [LeanDoc](https://github.com/abooodbah/leandoc) | Word documents | `leandoc` |
 | [LeanRows](https://github.com/abooodbah/leanrows) | Large CSV, TSV, JSON Lines and log files | `leanrows` |
 | [LeanSlides](https://github.com/abooodbah/leanslides) | Presentations (.pptx, .ppsx, .potx, and macro-enabled files without running macros) | `leanslides` |
+| [LeanBook](https://github.com/abooodbah/leanbook) | EPUB books | `leanbook` |
 
 ## Install
 
@@ -17,9 +18,10 @@ scoop install lean/leanmark
 scoop install lean/leandoc
 scoop install lean/leanrows
 scoop install lean/leanslides
+scoop install lean/leanbook
 ```
 
-LeanMark, LeanDoc and LeanSlides need the Microsoft Edge WebView2 Runtime, which Windows 11
+LeanMark, LeanDoc, LeanSlides and LeanBook need the Microsoft Edge WebView2 Runtime, which Windows 11
 includes. On Windows 10, install it with `scoop install extras/webview2-runtime`
 if it is missing.
 
